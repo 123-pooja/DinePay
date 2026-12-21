@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DinePay | Food Delivery</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<header class="navbar">
+
+    <h1 class="logo">DinePay</h1>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#popular">Popular Food</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <button class="cart-button" id="cartButton">
+        Cart (0)
+    </button>
+
+</header>
+
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h2>Delicious Food, Delivered to Your Door!</h2>
+
+        <p>
+            Explore your favourite dishes, discover delicious meals
+            and enjoy convenient digital payments with DinePay.
+        </p>
+
+        <button onclick="exploreFood()">
+            Explore Food
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- Food Categories -->
+<section class="categories" id="categories">
+
+    <h2>Explore Food Categories</h2>
+
+    <div class="category-list">
+
+        <div class="category-card">🍕 Pizza</div>
+
+        <div class="category-card">🍔 Burgers</div>
+
+        <div class="category-card">🍛 Biryani</div>
+
+        <div class="category-card">🥗 Healthy Food</div>
+
+        <div class="category-card">🍰 Desserts</div>
+
+        <div class="category-card">🥡 Chinese</div>
+
+    </div>
+
+</section>
+
+
+<!-- Popular Food Section -->
+<section class="popular-food" id="popular">
+
+    <h2>Our Popular Dishes</h2>
+
+    <div class="food-container">
+
+
+        <!-- Chicken Biryani -->
+        <div class="food-card">
+
+            <img
+                    src="images/chicken biryani.jpg"
+                    alt="Chicken Biryani"
+            >
+
+            <div class="food-details">
+
+                <h3>Chicken Biryani</h3>
+
+                <p>₹220</p>
+
+                <div class="description">
+                    Delicious aromatic biryani prepared
+                    with flavourful rice and traditional spices.
+                </div>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Veg Cheese Pizza -->
+        <div class="food-card">
+
+            <img
+                    src="images/veg cheese pizza.jpg"
+                    alt="Veg Cheese Pizza"
+            >
+
+            <div class="food-details">
+
+                <h3>Veg Cheese Pizza</h3>
+
+                <p>₹250</p>
+
+                <div class="description">
+                    Fresh vegetables topped with melted cheese
+                    and delicious pizza sauce.
+                </div>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Classic Burger -->
+        <div class="food-card">
+
+            <img
+                    src="images/burger.jpg"
+                    alt="Classic Burger"
+            >
+
+            <div class="food-details">
+
+                <h3>Classic Burger</h3>
+
+                <p>₹150</p>
+
+                <div class="description">
+                    Juicy burger filled with fresh vegetables,
+                    cheese and delicious sauces.
+                </div>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Masala Dosa -->
+        <div class="food-card">
+
+            <img
+                    src="images/masala dosa.jpg"
+                    alt="Masala Dosa"
+            >
+
+            <div class="food-details">
+
+                <h3>Masala Dosa</h3>
+
+                <p>₹100</p>
+
+                <div class="description">
+                    Crispy South Indian dosa served with
+                    delicious potato filling and chutney.
+                </div>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- Why Choose DinePay -->
+<section class="categories">
+
+    <h2>Why Choose DinePay?</h2>
+
+    <div class="category-list">
+
+        <div class="category-card">
+            🍽️ Fresh Food
+            <p>Enjoy delicious and quality meals.</p>
+        </div>
+
+        <div class="category-card">
+            🚚 Easy Ordering
+            <p>Order your favourite food conveniently.</p>
+        </div>
+
+        <div class="category-card">
+            💳 Digital Payments
+            <p>Experience convenient simulated banking payments.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Footer -->
+<footer id="contact">
+
+    <h3>DinePay</h3>
+
+    <p>Order Delicious. Pay Securely.</p>
+
+    <p>© 2026 DinePay. All Rights Reserved.</p>
+
+</footer>
+
+
+<!-- JavaScript -->
+<script src="js/app.js"></script>
+
+</body>
+
+</html>
