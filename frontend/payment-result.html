@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DinePay | Payment Result</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1 class="logo">DinePay</h1>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cart.html">My Cart</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="result-container">
+
+    <div id="resultIcon" class="result-icon"></div>
+
+    <h2 id="resultTitle"></h2>
+
+    <p id="resultMessage"></p>
+
+    <div class="result-details">
+
+        <h3>Transaction Details</h3>
+
+        <p>
+            Transaction ID:
+            <span id="transactionId"></span>
+        </p>
+
+        <p>
+            Payment Method:
+            <span id="paymentMethod"></span>
+        </p>
+
+        <p>
+            Payment Status:
+            <span id="paymentStatus"></span>
+        </p>
+
+        <h3 class="result-amount">
+            Amount Paid: ₹<span id="paymentAmount"></span>
+        </h3>
+
+    </div>
+
+    <a href="index.html" class="result-button">
+        Back to Home
+    </a>
+
+</main>
+
+<footer>
+    <h3>DinePay</h3>
+    <p>Order Delicious. Pay Securely.</p>
+</footer>
+
+<script src="js/payment-result.js"></script>
+
+</body>
+</html>

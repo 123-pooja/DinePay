@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="DinePay Automation Suite">
+
+    <test name="DinePay Functional Tests">
+
+        <classes>
+            <class name="tests.HomePageTest"/>
+            <class name="tests.AddToCartTest"/>
+            <class name="tests.CartTest"/>
+            <class name="tests.CheckoutTest"/>
+            <class name="tests.PaymentTest"/>
+            <class name="tests.InvalidCheckoutTest"/>
+            <class name="tests.InvalidOtpTest"/>
+            <class name="tests.PaymentFailureTest"/>
+            <class name="tests.NetBankingTest"/>
+            <class name="tests.CODTest"/>
+            <class name="tests.InvalidBankLoginTest"/>
+            <class name="tests.UPITest"/>
+            <class name="tests.DebitCardTest"/>
+            <class name="tests.EmptyCartTest"/>
+            <class name="tests.CheckoutRequiredFieldTest"/>
+            <class name="tests.InvalidMobileTest"/>
+            <class name="tests.InvalidPincodeTest"/>
+            <class name="tests.FoodListingTest"/>
+            <class name="tests.FoodImageTest"/>
+            <class name="tests.HomePageNavigationTest"/>
+            <class name="tests.CartQuantityTest"/>
+            <class name="tests.CartRemoveTest"/>
+            <class name="tests.MultipleCartItemsTest"/>
+            <class name="tests.UPIQRVisibilityTest"/>
+            <class name="tests.NetBankingBankSelectionTest"/>
+            <class name="tests.CODCartClearingTest"/>
+            <class name="tests.InvalidCardNumberTest"/>
+            <class name="tests.InvalidCVVTest"/>
+            <class name="tests.InvalidBankSelectionTest"/>
+            <class name="tests.BankLoginPageTest"/>
+            <class name="tests.OrderAmountTest"/>
+            <class name="tests.CheckoutOrderSummaryTest"/>
+            <class name="tests.PaymentPageAmountDisplayTest"/>
+            <class name="tests.UPIPaymentSectionTest"/>
+            <class name="tests.DebitCardPaymentSectionTest"/>
+            <class name="tests.NetBankingPaymentSectionTest"/>
+            <class name="tests.CODPaymentSectionTest"/>
+            <class name="tests.OTPFieldValidationTest"/>
+        </classes>
+
+    </test>
+
+</suite>

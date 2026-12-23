@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DinePay | Payment Verification</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1 class="logo">DinePay</h1>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cart.html">My Cart</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="verify-container">
+
+    <h2>Payment Verification</h2>
+    <p>Enter the demo OTP to complete your payment.</p>
+
+    <div class="verify-summary">
+        <h3>Payment Amount</h3>
+        <h2>₹<span id="verifyAmount">0</span></h2>
+        <p>Payment Method: <span id="verifyMethod"></span></p>
+    </div>
+
+    <form id="verifyForm">
+
+        <label for="otp">Enter OTP</label>
+
+        <input
+                type="text"
+                id="otp"
+                placeholder="Enter 6-digit OTP"
+                maxlength="6"
+                pattern="[0-9]{6}"
+                inputmode="numeric"
+                required
+        >
+
+        <p class="otp-hint">Demo OTP: 123456</p>
+
+        <p id="otpMessage" aria-live="polite"></p>
+
+        <button type="submit">Verify & Pay</button>
+
+    </form>
+
+    <a href="payment.html">Back to Payment</a>
+
+</main>
+
+<script src="js/verify-payment.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DinePay | Payment</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>DinePay</h2>
+        <a href="cart.html">Back to Cart</a>
+    </nav>
+</header>
+
+<main class="payment-container">
+    <h1>Complete Your Payment</h1>
+
+    <div class="payment-summary">
+        <h3>Order Amount</h3>
+        <h2 id="paymentAmount">₹0</h2>
+    </div>
+
+    <form id="paymentForm">
+
+        <h3>Select Payment Method</h3>
+
+        <div class="payment-options">
+            <label>
+                <input type="radio" name="paymentMethod" value="UPI" required>
+                UPI
+            </label>
+
+            <label>
+                <input type="radio" name="paymentMethod" value="Debit Card">
+                Debit Card
+            </label>
+
+            <label>
+                <input type="radio" name="paymentMethod" value="Net Banking">
+                Net Banking
+            </label>
+
+            <label>
+                <input type="radio" name="paymentMethod" value="COD">
+                Cash on Delivery
+            </label>
+        </div>
+
+        <!-- UPI SECTION -->
+        <div id="upiSection" class="payment-details" hidden>
+            <h3>UPI Payment</h3>
+            <p>Scan this demo QR code using your UPI app.</p>
+
+            <img
+                    src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=DINEPAY-DEMO-PAYMENT-NOT-REAL"
+                    alt="Demo UPI QR code"
+                    width="200"
+                    height="200"
+            >
+
+            <p><strong>Demo UPI ID:</strong> dinepay.demo@upi</p>
+            <p class="demo-note">
+                This is a demonstration QR code. It will not transfer money.
+            </p>
+        </div>
+
+        <!-- DEBIT CARD SECTION -->
+        <div id="cardSection" class="payment-details" hidden>
+            <h3>Debit Card Details</h3>
+
+            <label for="cardName">Cardholder Name</label>
+            <input type="text" id="cardName" placeholder="Demo User">
+
+            <label for="cardNumber">Card Number</label>
+            <input type="text" id="cardNumber"
+                   placeholder="1234 5678 9012 3456"
+                   maxlength="19" inputmode="numeric">
+
+            <label for="expiry">Expiry Date</label>
+            <input type="month" id="expiry">
+
+            <label for="cvv">CVV</label>
+            <input type="password" id="cvv"
+                   placeholder="123" maxlength="3"
+                   inputmode="numeric">
+
+            <p class="demo-note">
+                Enter dummy details only. Never use a real card.
+            </p>
+        </div>
+
+        <!-- NET BANKING SECTION -->
+        <div id="netBankingSection" class="payment-details" hidden>
+            <h3>Select Your Bank</h3>
+
+            <select id="bankName">
+                <option value="">Select Bank</option>
+                <option value="SBI">State Bank of India</option>
+                <option value="HDFC">HDFC Bank</option>
+                <option value="ICICI">ICICI Bank</option>
+                <option value="Axis">Axis Bank</option>
+                <option value="Kotak">Kotak Mahindra Bank</option>
+            </select>
+
+            <p class="demo-note">
+                A simulated bank authentication step will follow.
+                Do not enter real banking credentials.
+            </p>
+        </div>
+
+        <!-- CASH ON DELIVERY SECTION -->
+        <div id="codSection" class="payment-details" hidden>
+            <h3>Cash on Delivery</h3>
+            <p>You can pay the delivery partner when your order arrives.</p>
+            <p><strong>Amount to pay:</strong> <span id="codAmount">₹0</span></p>
+        </div>
+
+        <button type="submit" id="continuePayment">
+            Continue
+        </button>
+
+    </form>
+</main>
+
+<script src="js/payment.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DinePay | Bank Authentication</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>DinePay</h2>
+        <a href="payment.html">Back to Payment</a>
+    </nav>
+</header>
+
+<main class="payment-container">
+
+    <h1>Net Banking Authentication</h1>
+
+    <div class="payment-summary">
+        <h3>Selected Bank</h3>
+        <h2 id="selectedBank">Loading...</h2>
+
+        <h3>Payment Amount</h3>
+        <h2 id="bankAmount">₹0</h2>
+    </div>
+
+    <form id="bankLoginForm">
+
+        <h3>Demo Bank Login</h3>
+
+        <label for="bankUsername">Username</label>
+        <input
+                type="text"
+                id="bankUsername"
+                placeholder="Enter demo username"
+                required
+        >
+
+        <label for="bankPassword">Password</label>
+        <input
+                type="password"
+                id="bankPassword"
+                placeholder="Enter demo password"
+                required
+        >
+
+        <p class="demo-note">
+            This is a simulated bank login for DinePay.
+            Do not enter real banking credentials.
+        </p>
+
+        <button type="submit">Login and Continue</button>
+
+    </form>
+
+</main>
+
+<script src="js/bank-login.js"></script>
+</body>
+</html>
